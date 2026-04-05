@@ -32,7 +32,18 @@ export default function Home() {
           </div>
 
           <div className="bg-white p-2">
-          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-t mt-4 decoration-black underline uppercase">
+          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-dashed border-t mt-4 decoration-black underline uppercase">
+            Career Goals 
+          </h2>
+           <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
+           My career goal is earn my CPA and obtain an accounting position at a public firm. 
+           Additionally, I hope to be more proficient in coding to gain a better understanding 
+           of how computer programs work and be able to adapt to the everchanging technological world. 
+           These skills will help me better adapt to the world around me and the professional world. 
+           I hope that one day I will be able to develop a program that can improve the efficiency of a company.
+          </section>
+
+          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-dashed border-t mt-4 decoration-black underline uppercase">
             Education
           </h2>
           <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
@@ -44,7 +55,20 @@ export default function Home() {
            B.S. Business Analytics & Information Systems - May 2028
            </p>
            MUMA College of Business, University of South Florida 
-      
+          </section>
+
+          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-t mt-4 decoration-black underline uppercase">
+            Work Experience
+          </h2>
+          <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
+           
+          </section>
+
+          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-t mt-4 decoration-black underline uppercase">
+            Skills
+          </h2>
+          <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
+           
           </section>
           </div>
 
