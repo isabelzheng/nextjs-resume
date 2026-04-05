@@ -33,14 +33,10 @@ export default function Home() {
 
           <div className="bg-white p-2">
           <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-dashed border-t mt-4 decoration-black underline uppercase">
-            Career Goals 
+            Objective 
           </h2>
            <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
-           My career goal is to earn my CPA and obtain an accounting position at a public firm. 
-           Additionally, I hope to be more proficient in coding to gain a better understanding 
-           of how computer programs work and be able to adapt to the everchanging technological world. 
-           These skills will help me better adapt to the world around me and the professional world. 
-           I hope that one day I will be able to develop a program that can improve the efficiency of a company.
+            Seeking a challenging internship in the field of data analytics, where I can apply my strong analytical skills, attention to detail, and passion for data-driven decision making to contribute to the success of a dynamic organization. Eager to gain hands-on experience and further develop my expertise in data analysis, visualization, and problem-solving while working collaboratively with a team of professionals.
           </section>
 
           <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-dashed border-t mt-4 decoration-black underline uppercase">
@@ -58,16 +54,27 @@ export default function Home() {
           </section>
 
           <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-t mt-4 decoration-black underline uppercase">
-            Work Experience
+            Work/Leadership Experience
           </h2>
           <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
-           
+           <p className="font-semibold">
+           China Wok - Cashier
+           </p>
+           Oct 2021 - Aug 2023
+           <p className="font-semibold mt-4">
+           Tampa Bay Chinese School - TA
+           </p>
+           Aug 2022 - May 2023
+           <p className="font-semibold mt-4">
+           Accounting Society at USF - Historian
+           </p>
+           Sep 2025 - Dec 2025
           </section>
 
           <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-t mt-4 decoration-black underline uppercase">
             Skills
           </h2>
-          <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
+          <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400 px-4">
            <li> 
           JavaScript
           </li>
