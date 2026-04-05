@@ -3,7 +3,7 @@ export default function Home() {
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="w-full max-w-3xl flex-col items-center justify-between py-16 px-12 bg-white dark:bg-black sm:items-start">
         <div className="flex flex-col items-center gap-6 bg-white p-2">
-          <h1 className="max-w-3xl text-3xl font-bold leading-10 tracking-tight text-black dark:text-zinc-50 text-center uppercase">
+          <h1 className="max-w-3xl text-3xl font-bold leading-10 tracking-tight text-cyan-700 dark:text-zinc-50 text-center uppercase decoration-cyan-700 underline">
             Isabel Zheng 
           </h1>
           <p className="max-w-3xl text-sm leading-6 text-black dark:text-zinc-400">
@@ -32,14 +32,14 @@ export default function Home() {
           </div>
 
           <div className="bg-white p-2">
-          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-dashed border-t mt-4 decoration-black underline uppercase">
+          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-cyan-600 dark:text-zinc-50 border-dashed border-t border-black mt-4 decoration-cyan-600 underline uppercase">
             Objective 
           </h2>
            <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
             Seeking a challenging internship in the field of data analytics, where I can apply my strong analytical skills, attention to detail, and passion for data-driven decision making to contribute to the success of a dynamic organization. Eager to gain hands-on experience and further develop my expertise in data analysis, visualization, and problem-solving while working collaboratively with a team of professionals.
           </section>
 
-          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-dashed border-t mt-4 decoration-black underline uppercase">
+          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-cyan-600 dark:text-zinc-50 border-dashed border-t border-black mt-4 decoration-cyan-600  underline uppercase">
             Education
           </h2>
           <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
@@ -53,7 +53,7 @@ export default function Home() {
            MUMA College of Business, University of South Florida 
           </section>
 
-          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-t mt-4 decoration-black underline uppercase">
+          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-cyan-600 dark:text-zinc-50 border-t border-black mt-4 decoration-cyan-600 underline uppercase">
             Work/Leadership Experience
           </h2>
           <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
@@ -71,22 +71,14 @@ export default function Home() {
            Sep 2025 - Dec 2025
           </section>
 
-          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-black dark:text-zinc-50 border-t mt-4 decoration-black underline uppercase">
+          <h2 className="max-w-3xl text-l font-bold leading-10 tracking-tight text-cyan-600 dark:text-zinc-50 border-t border-black mt-4 decoration-cyan-600 underline uppercase">
             Skills
           </h2>
           <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400 px-4">
-           <li> 
-          JavaScript
-          </li>
-          <li> 
-          HTML 5 
-          </li>
-          <li> 
-          CSS 3
-          </li>
-          <li> 
-          React JS 
-          </li>
+           <li> JavaScript </li>
+          <li> HTML 5 </li>
+          <li> CSS 3 </li>
+          <li> React JS </li>
           </section>
           </div>
 
