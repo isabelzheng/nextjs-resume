@@ -36,7 +36,7 @@ export default function Home() {
             Career Goals 
           </h2>
            <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
-           My career goal is earn my CPA and obtain an accounting position at a public firm. 
+           My career goal is to earn my CPA and obtain an accounting position at a public firm. 
            Additionally, I hope to be more proficient in coding to gain a better understanding 
            of how computer programs work and be able to adapt to the everchanging technological world. 
            These skills will help me better adapt to the world around me and the professional world. 
@@ -68,7 +68,18 @@ export default function Home() {
             Skills
           </h2>
           <section className="max-w-3xl text-sm text-zinc-600 dark:text-zinc-400">
-           
+           <li> 
+          JavaScript
+          </li>
+          <li> 
+          HTML 5 
+          </li>
+          <li> 
+          CSS 3
+          </li>
+          <li> 
+          React JS 
+          </li>
           </section>
           </div>
 
