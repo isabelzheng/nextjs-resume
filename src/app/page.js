@@ -10,21 +10,21 @@ export default function Home() {
           Email: {" "} 
             <a
               href="mailto:iz388@usf.edu"
-              className="max-w-3xl text-sm leading-6 text-cyan-900/60 decoration-cyan-900/70 underline dark:text-zinc-400"
+              className="max-w-3xl text-sm leading-6 text-cyan-900/60 decoration-cyan-900/60 underline dark:text-zinc-400"
             >
              iz388@usf.edu {" "} 
             </a>
             | GitHub: {" "} 
             <a
               href="https://github.com/isabelzheng"
-              className="max-w-3xl text-sm leading-6 text-cyan-900/60 decoration-cyan-900/70 underline dark:text-zinc-400"
+              className="max-w-3xl text-sm leading-6 text-cyan-900/60 decoration-cyan-900/60 underline dark:text-zinc-400"
             >
            github.com/isabelzheng {" "}
             </a>
             | LinkedIn: {" "}
             <a
               href="https://linkedin.com/in/isabelzhengg"
-              className="max-w-3xl text-sm leading-6 text-cyan-900/60 decoration-cyan-900/70 underline dark:text-zinc-400"
+              className="max-w-3xl text-sm leading-6 text-cyan-900/60 decoration-cyan-900/60 underline dark:text-zinc-400"
             >
            linkedin.com/in/isabelzhengg
             </a>
